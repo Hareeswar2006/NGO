@@ -26,7 +26,7 @@ const ChatBot: React.FC = () => {
     setLoading(true);
 
     try {
-      const response = await chatWithNGOAssistant(messages, userMsg);
+      const response = await chatWithNGOAssistant(userMsg);
       setMessages(prev => [...prev, { role: 'model', text: response }]);
     } catch (e) {
       setMessages(prev => [...prev, { role: 'model', text: 'Sorry, I am having trouble connecting right now.' }]);

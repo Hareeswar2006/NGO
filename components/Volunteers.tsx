@@ -119,7 +119,7 @@ const Volunteers: React.FC<VolunteersProps> = ({ events, user, onJoin }) => {
 
                     {isVolunteer ? (
                       <button 
-                        disabled={hasJoined}
+                        disabled={hasJoined ?? false}
                         onClick={() => onJoin(event.id)}
                         className={`px-10 py-3 rounded-2xl font-black text-sm uppercase tracking-widest transition-all ${
                           hasJoined 
